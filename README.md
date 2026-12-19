@@ -42,3 +42,4 @@ Proyek ini masih dapat dikembangkan lebih lanjut dalam berbagai aspek, seperti:
 3. **Mengembangkan aplikasi berbasis web atau mobile** untuk membantu tenaga medis dalam mendeteksi kanker payudara secara otomatis.
 
 
+<img width="1248" height="706" alt="image" src="https://github.com/user-attachments/assets/50a73dc4-9726-4774-96e1-3ec5a99c42b3" />
